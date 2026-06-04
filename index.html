@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DSTRKT Menswear | Camisetas, camisas e blusas masculinas</title>
+  <meta name="description" content="DSTRKT Menswear: loja masculina de camisetas, camisas, overshirts, moletons e blusas com identidade urbana e acabamento premium.">
+  <meta name="theme-color" content="#0b1217">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-track">
+      <span>FRETE GRÁTIS ACIMA DE R$ 399</span><i></i><span>5% OFF NO PIX</span><i></i><span>TROCA FÁCIL EM ATÉ 7 DIAS</span><i></i><span>ENVIO PARA TODO O BRASIL</span>
+      <span>FRETE GRÁTIS ACIMA DE R$ 399</span><i></i><span>5% OFF NO PIX</span><i></i><span>TROCA FÁCIL EM ATÉ 7 DIAS</span><i></i><span>ENVIO PARA TODO O BRASIL</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegação principal">
+      <button class="menu-toggle" data-menu-toggle type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+      <a class="brand" href="#inicio"><img src="assets/brand/logo.svg" alt="DSTRKT Menswear"></a>
+      <div class="nav-links" data-nav-menu>
+        <a href="#novidades" class="active">Novidades</a>
+        <a href="#produtos" data-category-link="camisetas">Camisetas</a>
+        <a href="#produtos" data-category-link="camisas">Camisas</a>
+        <a href="#produtos" data-category-link="blusas">Blusas</a>
+        <a href="#editorial">Editorial</a>
+        <a href="#produtos" data-sale>Sale</a>
+      </div>
+      <div class="nav-actions">
+        <button class="search-trigger" type="button" data-search-trigger aria-label="Pesquisar produtos">
+          <svg viewBox="0 0 24 24"><path d="M11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Zm5-1 4 4"/></svg>
+        </button>
+        <button class="icon-action" type="button" aria-label="Favoritos" data-wishlist-open>
+          <svg viewBox="0 0 24 24"><path d="M20.8 8.4c0 5.1-8.8 10.5-8.8 10.5S3.2 13.5 3.2 8.4A4.6 4.6 0 0 1 12 6.5a4.6 4.6 0 0 1 8.8 1.9Z"/></svg>
+          <span data-wishlist-count>0</span>
+        </button>
+        <button class="icon-action" type="button" aria-label="Sacola" data-cart-open>
+          <svg viewBox="0 0 24 24"><path d="M6.5 8h11l1 12h-13l1-12Zm3-1V5.8a2.5 2.5 0 0 1 5 0V7"/></svg>
+          <span data-cart-count>0</span>
+        </button>
+      </div>
+    </nav>
+    <div class="search-panel" data-search-panel>
+      <div class="container search-layout">
+        <label for="searchInput">Pesquisar</label>
+        <input id="searchInput" data-search-input type="search" placeholder="Ex.: camiseta oversized, camisa, moletom..." autocomplete="off">
+        <button type="button" data-search-close aria-label="Fechar pesquisa">×</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" aria-label="Coleções em destaque">
+      <div class="hero-slider" data-slider>
+        <article class="slide active" data-slide="0">
+          <div class="container slide-grid">
+            <div class="slide-copy reveal">
+              <p class="kicker">DROP 01 / ESSENCIAIS</p>
+              <h1>ROUPA<br>MASCULINA<br><span>COM PRESENÇA.</span></h1>
+              <p class="subtitle">Camisetas de gramatura alta, camisas que elevam o visual e blusas construídas para durar mais de uma temporada.</p>
+              <div class="hero-buttons">
+                <a class="button light" href="#produtos" data-category-link="camisetas">Ver camisetas</a>
+                <a class="button outline" href="#colecoes">Explorar coleção</a>
+              </div>
+              <div class="hero-meta">
+                <strong>01</strong><span></span><small>Heavy cotton / fit oversized</small>
+              </div>
+            </div>
+            <div class="slide-media reveal">
+              <div class="image-stage">
+                <img src="assets/images/camiseta-offwhite.webp" alt="Modelo masculino usando camiseta branca oversized">
+                <span class="photo-caption">CAMISETA HEAVY / OFF WHITE</span>
+              </div>
+              <div class="media-specs">
+                <div><span>FIT</span><strong>OVERSIZED</strong></div>
+                <div><span>TECIDO</span><strong>ALGODÃO 240G</strong></div>
+                <div><span>DROP</span><strong>LIMITADO</strong></div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="slide" data-slide="1">
+          <div class="container slide-grid">
+            <div class="slide-copy">
+              <p class="kicker">CAMISAS / LAYER 02</p>
+              <h1>TEXTURA<br>PARA UM LOOK<br><span>SEM ÓBVIO.</span></h1>
+              <p class="subtitle">Camisas resort e overshirts para compor com camiseta básica, calça reta e acessórios discretos.</p>
+              <div class="hero-buttons">
+                <a class="button light" href="#produtos" data-category-link="camisas">Ver camisas</a>
+                <button class="button outline" type="button" data-product-quick="overshirt-cord">Comprar o look</button>
+              </div>
+              <div class="hero-meta"><strong>02</strong><span></span><small>Textura / sobreposição / corte reto</small></div>
+            </div>
+            <div class="slide-media">
+              <div class="image-stage">
+                <img src="assets/images/overshirt-cord.webp" alt="Modelo masculino usando overshirt marrom de textura">
+                <span class="photo-caption">OVERSHIRT CORD / TERRA</span>
+              </div>
+              <div class="media-specs">
+                <div><span>FIT</span><strong>REGULAR</strong></div>
+                <div><span>BASE</span><strong>CAMISETA PRETA</strong></div>
+                <div><span>ESTILO</span><strong>URBANO</strong></div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="slide" data-slide="2">
+          <div class="container slide-grid">
+            <div class="slide-copy">
+              <p class="kicker">BLUSAS / CORE WARM</p>
+              <h1>CONFORTO<br>COM CORTE<br><span>PRECISO.</span></h1>
+              <p class="subtitle">Blusas e moletons masculinos em tons neutros para o frio leve da cidade e combinações limpas.</p>
+              <div class="hero-buttons">
+                <a class="button light" href="#produtos" data-category-link="blusas">Ver blusas</a>
+                <button class="button outline" type="button" data-product-quick="blusa-core">Comprar agora</button>
+              </div>
+              <div class="hero-meta"><strong>03</strong><span></span><small>Moletom / fleece / tons neutros</small></div>
+            </div>
+            <div class="slide-media">
+              <div class="image-stage">
+                <img src="assets/images/blusa-creme.webp" alt="Modelo masculino usando blusa de moletom bege">
+                <span class="photo-caption">BLUSA CORE / STONE</span>
+              </div>
+              <div class="media-specs">
+                <div><span>TOQUE</span><strong>MACIO</strong></div>
+                <div><span>COLEÇÃO</span><strong>CORE</strong></div>
+                <div><span>CORES</span><strong>03</strong></div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="container slider-controls">
+        <div class="slider-dots" data-slider-dots></div>
+        <div class="slide-arrows">
+          <button type="button" data-prev aria-label="Slide anterior">←</button>
+          <button type="button" data-next aria-label="Próximo slide">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Categorias">
+      <div class="ticker-run">
+        <span>CAMISETAS</span><b>•</b><span>CAMISAS</span><b>•</b><span>BLUSAS</span><b>•</b><span>MOLETONS</span><b>•</b><span>OVERSHIRTS</span><b>•</b><span>FIT OVERSIZED</span><b>•</b>
+        <span>CAMISETAS</span><b>•</b><span>CAMISAS</span><b>•</b><span>BLUSAS</span><b>•</b><span>MOLETONS</span><b>•</b><span>OVERSHIRTS</span><b>•</b><span>FIT OVERSIZED</span><b>•</b>
+      </div>
+    </section>
+
+    <section class="categories section" id="colecoes">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="kicker">COLEÇÕES</p><h2>Escolha a sua base.</h2></div>
+          <p>Peças masculinas essenciais, com visual urbano e combinação fácil para trabalho, rotina ou noite.</p>
+        </div>
+        <div class="category-grid">
+          <a class="category-card reveal" href="#produtos" data-category-link="camisetas">
+            <img src="assets/images/camiseta-graphic.webp" alt="Camiseta masculina preta estampada">
+            <div><h3>Camisetas</h3><p>Heavy cotton, básicas e estampadas.</p><span>Comprar →</span></div>
+          </a>
+          <a class="category-card reveal" href="#produtos" data-category-link="camisas">
+            <img src="assets/images/camisa-xadrez.webp" alt="Camisa masculina xadrez com sobreposição">
+            <div><h3>Camisas</h3><p>Overshirts, resort e textura.</p><span>Comprar →</span></div>
+          </a>
+          <a class="category-card reveal" href="#produtos" data-category-link="blusas">
+            <img src="assets/images/moletom-offwhite.webp" alt="Moletom masculino claro">
+            <div><h3>Blusas</h3><p>Moletons e hoodies essenciais.</p><span>Comprar →</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="products section" id="produtos">
+      <div class="container">
+        <div class="products-head reveal">
+          <div>
+            <p class="kicker" id="novidades">NOVO DROP</p>
+            <h2>Peças em destaque</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filtrar produtos">
+            <button type="button" class="active" data-filter="todos">Todos</button>
+            <button type="button" data-filter="camisetas">Camisetas</button>
+            <button type="button" data-filter="camisas">Camisas</button>
+            <button type="button" data-filter="blusas">Blusas</button>
+          </div>
+        </div>
+        <div class="product-grid" data-product-grid></div>
+        <div class="empty-state" data-empty hidden>Nenhuma peça encontrada para a busca.</div>
+      </div>
+    </section>
+
+    <section class="banner-editorial section" id="editorial">
+      <div class="container editorial-grid">
+        <figure class="editorial-photo reveal"><img src="assets/images/loja-interna.webp" alt="Interior de loja masculina com camisas expostas"></figure>
+        <div class="editorial-copy reveal">
+          <p class="kicker">DSTRKT STUDIO</p>
+          <h2>Feito para vestir bem sem esforço.</h2>
+          <p>Uma curadoria masculina que privilegia caimento, textura e combinações fáceis. Camisetas encorpadas, camisas abertas sobre a base certa e blusas que completam o visual.</p>
+          <div class="editorial-stats">
+            <div><strong>03</strong><span>categorias essenciais</span></div>
+            <div><strong>08</strong><span>peças do novo drop</span></div>
+            <div><strong>SP</strong><span>identidade urbana</span></div>
+          </div>
+          <a class="button dark" href="#produtos">Conhecer o drop</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="lookbook section">
+      <div class="container">
+        <div class="lookbook-title reveal">
+          <p class="kicker">LOOKBOOK / 2026</p>
+          <h2>Formas de usar.</h2>
+        </div>
+        <div class="lookbook-grid">
+          <figure class="look large reveal"><img src="assets/images/camisa-resort.webp" alt="Modelo com camisa estampada"><figcaption>RESORT SHIRT / CITY LIGHT</figcaption></figure>
+          <figure class="look reveal"><img src="assets/images/hoodie-black.webp" alt="Modelo com hoodie preto"><figcaption>HOODIE BLACK</figcaption></figure>
+          <figure class="look reveal"><img src="assets/images/rack-camisas.webp" alt="Camisas masculinas em arara"><figcaption>SHIRT ROOM</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="support section" id="ajuda">
+      <div class="container support-grid">
+        <div class="support-title reveal">
+          <p class="kicker">SUPORTE</p>
+          <h2>Comprar online, sem complicação.</h2>
+          <p>Informações essenciais para a experiência de compra da loja masculina.</p>
+        </div>
+        <div class="accordion reveal">
+          <details open id="entrega"><summary>Entrega e prazos</summary><p>Envio para todo o Brasil. O prazo e valor são calculados conforme o CEP informado na finalização do pedido.</p></details>
+          <details id="trocas"><summary>Trocas e devoluções</summary><p>Peças sem uso podem ser solicitadas para troca em até 7 dias após o recebimento, mantendo etiquetas e embalagem.</p></details>
+          <details id="medidas"><summary>Tabela de medidas</summary><p>Antes de concluir, informe seu tamanho no pedido. A equipe confirma as medidas disponíveis para cada modelagem.</p></details>
+          <details id="pagamentos"><summary>Pagamentos</summary><p>PIX com 5% de desconto e cartão sujeito às condições informadas durante o atendimento.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container newsletter-grid">
+        <div>
+          <p class="kicker">DSTRKT LIST</p>
+          <h2>Receba drops e acesso antecipado.</h2>
+        </div>
+        <form data-newsletter>
+          <label class="sr-only" for="email">E-mail</label>
+          <input id="email" type="email" required placeholder="Seu melhor e-mail">
+          <button class="button light" type="submit">Cadastrar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/brand/logo.svg" alt="DSTRKT Menswear">
+        <p>Moda masculina urbana: camisetas, camisas e blusas feitas para composições fortes e versáteis.</p>
+      </div>
+      <div>
+        <h3>Comprar</h3>
+        <a href="#produtos" data-category-link="camisetas">Camisetas</a>
+        <a href="#produtos" data-category-link="camisas">Camisas</a>
+        <a href="#produtos" data-category-link="blusas">Blusas</a>
+        <a href="#produtos" data-sale>Sale</a>
+      </div>
+      <div>
+        <h3>Ajuda</h3>
+        <a href="#entrega">Entrega e prazos</a>
+        <a href="#trocas">Trocas e devoluções</a>
+        <a href="#medidas">Tabela de medidas</a>
+        <a href="#pagamentos">Pagamentos</a>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <a data-whatsapp>Comprar por WhatsApp</a>
+        <p>@dstrkt.menswear</p>
+        <p>São Paulo • SP<br>Seg–Sex: 9h às 18h</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 DSTRKT Menswear. Projeto de portfólio.</span>
+      <span>Compra segura • PIX • Cartão</span>
+    </div>
+  </footer>
+
+  <aside class="drawer" data-cart aria-hidden="true" aria-label="Sacola">
+    <div class="drawer-header"><h2>Sua sacola</h2><button type="button" data-cart-close aria-label="Fechar">×</button></div>
+    <div class="drawer-items" data-cart-items></div>
+    <div class="drawer-footer">
+      <div class="drawer-total"><span>Total</span><strong data-cart-total>R$ 0,00</strong></div>
+      <button class="button light full" type="button" data-checkout>Finalizar pelo WhatsApp</button>
+      <small>Frete e pagamento confirmados no atendimento.</small>
+    </div>
+  </aside>
+
+  <section class="modal" data-modal aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-modal-close aria-label="Fechar">×</button>
+      <div class="modal-grid">
+        <img data-modal-image src="" alt="">
+        <div class="modal-content">
+          <p class="kicker" data-modal-category></p>
+          <h2 data-modal-name></h2>
+          <p class="modal-description" data-modal-description></p>
+          <strong class="modal-price" data-modal-price></strong>
+          <fieldset class="sizes">
+            <legend>Tamanho</legend>
+            <label><input type="radio" name="size" value="P"><span>P</span></label>
+            <label><input type="radio" name="size" value="M" checked><span>M</span></label>
+            <label><input type="radio" name="size" value="G"><span>G</span></label>
+            <label><input type="radio" name="size" value="GG"><span>GG</span></label>
+          </fieldset>
+          <button class="button dark full" type="button" data-modal-add>Adicionar à sacola</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="backdrop" data-backdrop></div>
+  <div class="toast" data-toast role="status"></div>
+</body>
+</html>
